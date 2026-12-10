@@ -1,0 +1,782 @@
+{
+  "site": "https://landscapetaman.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/arsitek/",
+      "score": 90
+    },
+    {
+      "url": "/berita/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/88/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/89/",
+      "score": 85
+    },
+    {
+      "url": "/carport/",
+      "score": 94
+    },
+    {
+      "url": "/category/gazebo/",
+      "score": 85
+    },
+    {
+      "url": "/category/gazebo/page/10/",
+      "score": 85
+    },
+    {
+      "url": "/category/gazebo/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/kolam-ikan/",
+      "score": 85
+    },
+    {
+      "url": "/category/kolam-ikan/page/10/",
+      "score": 85
+    },
+    {
+      "url": "/category/kolam-ikan/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/ornamen-dinding/",
+      "score": 85
+    },
+    {
+      "url": "/category/ornamen-dinding/page/10/",
+      "score": 85
+    },
+    {
+      "url": "/category/ornamen-dinding/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/pembuatan-taman/",
+      "score": 85
+    },
+    {
+      "url": "/category/perawatan-taman/",
+      "score": 85
+    },
+    {
+      "url": "/category/perawatan-taman/page/10/",
+      "score": 85
+    },
+    {
+      "url": "/category/perawatan-taman/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/relief-dekorasi-tebing/",
+      "score": 85
+    },
+    {
+      "url": "/category/relief-dekorasi-tebing/page/10/",
+      "score": 85
+    },
+    {
+      "url": "/category/relief-dekorasi-tebing/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/tanaman-hias/",
+      "score": 85
+    },
+    {
+      "url": "/category/tanaman-hias/page/10/",
+      "score": 85
+    },
+    {
+      "url": "/category/tanaman-hias/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing",
+      "score": 91
+    },
+    {
+      "url": "/desain/kering/",
+      "score": 94
+    },
+    {
+      "url": "/desain/minimalis/",
+      "score": 94
+    },
+    {
+      "url": "/desain/roof-garden/",
+      "score": 90
+    },
+    {
+      "url": "/desain/vertikal/",
+      "score": 90
+    },
+    {
+      "url": "/eksterior/",
+      "score": 90
+    },
+    {
+      "url": "/gaya/bali/",
+      "score": 94
+    },
+    {
+      "url": "/gaya/eropa/",
+      "score": 94
+    },
+    {
+      "url": "/gaya/jepang/",
+      "score": 94
+    },
+    {
+      "url": "/gaya/modern-minimalis/",
+      "score": 90
+    },
+    {
+      "url": "/gaya/tropis-minimalis/",
+      "score": 90
+    },
+    {
+      "url": "/gazebo",
+      "score": 91
+    },
+    {
+      "url": "/interior/",
+      "score": 90
+    },
+    {
+      "url": "/jenis/bonsai/",
+      "score": 91
+    },
+    {
+      "url": "/jenis/bunga/",
+      "score": 91
+    },
+    {
+      "url": "/jenis/daun/",
+      "score": 91
+    },
+    {
+      "url": "/jenis/pohon/",
+      "score": 91
+    },
+    {
+      "url": "/jenis/pohon/page/2/",
+      "score": 91
+    },
+    {
+      "url": "/jenis/rumput/",
+      "score": 91
+    },
+    {
+      "url": "/jenis/semak/",
+      "score": 91
+    },
+    {
+      "url": "/kantor/",
+      "score": 94
+    },
+    {
+      "url": "/kolam-ikan",
+      "score": 91
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 94
+    },
+    {
+      "url": "/kota/",
+      "score": 94
+    },
+    {
+      "url": "/lingkungan-pemukiman/",
+      "score": 90
+    },
+    {
+      "url": "/ornamen-dinding",
+      "score": 91
+    },
+    {
+      "url": "/perawatan-taman",
+      "score": 91
+    },
+    {
+      "url": "/rooftop/",
+      "score": 94
+    },
+    {
+      "url": "/rumah-tinggal/",
+      "score": 94
+    },
+    {
+      "url": "/sekolah/",
+      "score": 94
+    },
+    {
+      "url": "/taman-mediterania/",
+      "score": 90
+    },
+    {
+      "url": "/tanaman-hias",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/bambu/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonasi-cemara/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-anting-putri/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-asam-jawa/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-bambu-kuning/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-beringin-dollar/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-beringin/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-boni/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-boungenville/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-cemara-udang/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-dewandaru/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-juniper/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-kimeng/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-lohansung/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-mame/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-mini/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-pinus/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-pohon-asem/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-sancang/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-santing/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-seribu-bintang/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-serut/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-sintetis/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-trembesi/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-ulmus/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/buang-chamomile/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/buang-fuchsia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-anggrek/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-asoka/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-bougainvillea/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-camelia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-cempaka-ungu/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-daffodil/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-daisy/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-dandelion/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-edelweis/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-ekor-singa/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-gaillardia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-kamboja/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-kenanga/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-krisna/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-lavender/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-lily/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-lotus/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-matahari/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-melati/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-peony/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-rafflesia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-rawelia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-raya/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-saffron/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-vinca/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-violces/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-violet/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-virginia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-wijaya-kusuma-kraton/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-zinnia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/cabai/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-binahong/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-cincau-hijau/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-cincau/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-gamal/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-salam/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-stevia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-vanili/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/kaktus/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/lidah-buaya/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/lidah-mertua/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/lily-of-the-valley/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-akasia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-almond/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-alpukat/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-andaliman/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-angsana/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-apel/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-aren/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-asam-jawa/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-bambu-kuning/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-baobab/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-beringin/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-blimbing-wuluh/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-bodhi/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-bungur/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-cemara-lilin/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-cemara/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-cendana/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-cengkeh/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-ceramai/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-ceri/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-darah-naga/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-delima/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-dewandaru/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-dolar/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-duku/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-eboin/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-eucalyptus/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-flamboyan/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-ginkgo-biloba/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-glodokan/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-kamboja/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-karet/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-kauri/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-kelor/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-kersen/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-klengkeng/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-leci/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-mahoni/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-mangga/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-moringa/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-murberi/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-nangka/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-palm/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-pinus/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-pisang/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-pule/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-rambutan/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-red-maple/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-sakura/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-sawo/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-sikas/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-sirsak/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-sukun/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-tanjung/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-tomat/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-willow/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-wisteria/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/rosemary/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/rumput-gajah-varigata/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/rumput-gajah/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/rumput-jepang/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/rumput-swiss/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/semak-blueberry/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/semak-ceplukan/",
+      "score": 87
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 94
+    },
+    {
+      "url": "/wilayah-industri/",
+      "score": 94
+    },
+    {
+      "url": "/wisata-liburan/",
+      "score": 90
+    }
+  ]
+}
